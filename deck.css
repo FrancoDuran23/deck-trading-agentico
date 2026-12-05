@@ -1,0 +1,59 @@
+/* Marca jujuy.dev para este deck: crema + tinta + degradado Hornocal + Space Grotesk / JetBrains Mono */
+@font-face{font-family:"Space Grotesk";src:url(fonts/SpaceGrotesk.ttf) format("truetype");font-weight:300 700}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/JetBrainsMono-VF.ttf) format("truetype");font-weight:100 800}
+:root{--accent:#1f4fbf;--cream:#ffffff;--cream-2:#f4f5f7;--paper:#f6f7f9;--ink:#15171c;--ink-2:#5a5f6b;--line:#e2e4e9;
+ --orange:var(--accent);--coral:var(--accent);--pink:var(--accent);--purple:var(--accent);--blue:var(--accent);
+ --horno:var(--accent);
+ --sans:"Space Grotesk",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+body{background:#0d0e11;font-family:var(--sans);color:var(--ink)}
+.stage{background:var(--cream)}
+.progress{background:var(--line);height:3px}.progress i{background:var(--horno)}
+.counter{font:600 13px/1 var(--mono);letter-spacing:3px;color:var(--ink-2);right:40px;bottom:17px}
+/* chrome */
+.logo{position:absolute;left:56px;top:34px;height:30px;z-index:5}
+.kicker{position:absolute;left:56px;top:42px;font:600 14px/1 var(--mono);letter-spacing:3px;text-transform:uppercase;color:var(--ink-2);z-index:5}
+.kicker b{color:var(--pink);font-weight:700}
+.src{position:absolute;left:56px;right:150px;bottom:16px;font:500 11.5px/1.35 var(--mono);color:var(--ink-2);z-index:5}
+.src a{color:inherit;text-decoration:underline;text-decoration-color:#c3c7cf;text-underline-offset:2px}
+.head{position:absolute;left:56px;top:100px;right:56px;z-index:3}
+h1,h2{font-family:var(--sans);font-weight:700;letter-spacing:-2px;line-height:1.02}
+h2{font-size:58px}
+.g{color:var(--accent)}
+.dark .g{color:#9db8ff}
+.mono{font:600 14px/1.3 var(--mono);letter-spacing:2.5px;text-transform:uppercase}
+.lead{font:500 26px/1.3 var(--sans);color:var(--ink-2)}
+.lead b{color:var(--ink);font-weight:700}
+.sup{display:inline-block;font:700 11px/1 var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--purple);border:1.5px solid var(--purple);padding:4px 6px 3px;vertical-align:middle;margin-left:6px;border-radius:3px}
+.dark .sup{color:#9db8ff;border-color:#9db8ff}
+.big{font:700 150px/.9 var(--sans);letter-spacing:-6px}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:8px;padding:22px 24px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid #b9bdc6;border-radius:4px;font:600 19px/1 var(--sans);white-space:nowrap}
+.chip.solid{background:var(--ink);color:var(--cream)}
+.rule{width:40px;height:2px;background:var(--accent);margin-bottom:20px}
+/* oscuro */
+.slide.dark{background:var(--ink);color:var(--cream)}
+.dark .kicker,.dark .src,.dark .lead{color:#b9bdc6}
+.dark .src a{text-decoration-color:#6b707b}
+.dark .lead b{color:#fff}
+/* notas / presentador / UI con colores de marca */
+.notes-panel{background:rgba(21,23,28,.97);border-color:var(--accent);font:500 20px/1.45 var(--sans)}
+.notes-panel .np-head{font-family:var(--mono);color:#9db8ff}
+.notes-panel .np-next{font-family:var(--mono)}
+body.presenter .notes-panel{border-left-color:var(--accent)}
+.deck-ui{font-family:var(--mono)}
+.deck-ctrl button{border:1px solid #c3c7cf;color:var(--ink);background:rgba(255,255,255,.92);box-shadow:none;border-radius:6px}
+.deck-ctrl button:hover{background:var(--purple);border-color:var(--purple)}
+.deck-dots i.on{background:var(--pink);border-color:var(--pink)}
+.deck-overview{background:rgba(13,14,17,.97)}
+.deck-overview h2{font:700 40px/1 var(--sans);text-transform:none;letter-spacing:-1px}
+.deck-thumb{background:#1d2028;border-color:#30343e;font-family:var(--sans);border-radius:6px}
+.deck-thumb b{font-family:var(--mono);color:#9db8ff}
+.deck-thumb:hover,.deck-thumb.cur{border-color:var(--accent);background:#262a34}
+/* render limpio: ?shot=1 oculta la UI */
+html.shot .deck-ui{display:none}
+/* logo monocromo (versión blanca de la marca, oscurecida en fondo claro) */
+.logo.mono-logo{filter:brightness(0);opacity:.88}
+.s01 .kicker,.s12 .kicker{left:auto;right:56px}
+.s12 .rule{background:#9db8ff}
+.s02 .num .g,.s07 .no .g{color:#9db8ff}
+.logo.mono-logo,.s12 .logo{height:36px;top:32px}
