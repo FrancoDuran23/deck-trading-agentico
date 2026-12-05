@@ -5,148 +5,158 @@
 <script>if(/[?&]shot=1/.test(location.search))document.documentElement.classList.add('shot')</script>
 <style>
 /* 01 portada */
-.s01 .copy{position:absolute;left:56px;top:150px;width:980px;z-index:3}
-.s01 .copy .mono{color:var(--pink);margin-bottom:22px}
-.s01 h1{font-size:72px;letter-spacing:-2.5px}
-.s01 .lead{margin-top:24px;width:660px;font-size:25px}
-.s01 .who{position:absolute;left:56px;bottom:58px;border-top:2px solid var(--ink);padding-top:14px;display:flex;align-items:center;gap:18px}
+.s01 .copy{position:absolute;left:56px;top:170px;width:1000px}
+.s01 .copy .mono{color:var(--accent);margin-bottom:24px}
+.s01 h1{font-size:64px;letter-spacing:-2.5px;line-height:1.06}
+.s01 .who{position:absolute;left:56px;bottom:58px;border-top:2px solid var(--ink);padding-top:14px}
 .s01 .who b{display:block;font:700 22px/1.1 var(--sans)}
 .s01 .who span{display:block;font:500 15px/1.4 var(--mono);color:var(--ink-2);margin-top:4px}
-.s01 .tagbox{position:absolute;right:56px;bottom:66px;z-index:3}
-/* 02 problema */
-.s02 .head{width:700px}
-.s02 h2{font-size:52px}
-.s02 .tail{position:absolute;left:56px;top:368px;display:flex;gap:12px}
-.s02 .why{position:absolute;left:56px;top:446px;width:640px;font:500 22px/1.4 var(--sans);color:var(--ink-2)}
-.s02 .why b{color:var(--ink)}
-.s02 .num{position:absolute;right:56px;top:110px;width:420px;height:470px;background:var(--ink);color:var(--cream);border-radius:8px;padding:36px 34px}
-.s02 .num .big{font-size:170px}
-.s02 .num p{font:500 23px/1.35 var(--sans);margin-top:18px;color:#d0d3da}
-.s02 .num p b{color:#fff}
-.s02 .num .mono{color:#9db8ff;margin-bottom:12px}
-/* 03 mercado */
-.s03 .lbl{position:absolute;left:56px;top:104px}
-.s03 .big{position:absolute;left:50px;top:140px;font-size:170px;letter-spacing:-7px;white-space:nowrap}
-.s03 .cap{position:absolute;left:58px;top:322px;width:620px;font:500 26px/1.3 var(--sans)}
-.s03 .stats{position:absolute;left:56px;top:410px;display:flex;gap:16px}
-.s03 .stat{width:200px}
-.s03 .stat b{display:block;font:700 54px/1 var(--sans);letter-spacing:-2px}
-.s03 .stat span{display:block;font:500 17px/1.3 var(--sans);color:var(--ink-2);margin-top:8px}
-.s03 .ops{position:absolute;right:56px;top:410px;width:500px}
-.s03 .ops .mono{margin-bottom:14px;color:var(--ink-2)}
-.s03 .ops .row{display:flex;flex-wrap:wrap;gap:10px}
-.s03 .ops .chip{font-size:18px}
-.s03 .gap{position:absolute;left:56px;top:560px;width:640px;font:500 17px/1.4 var(--sans);color:var(--ink-2);border-left:4px solid var(--pink);padding-left:14px}
-.s03 .gap b{color:var(--ink)}
-/* 04 por qué ahora */
-.s04 .line{position:absolute;left:56px;right:56px;top:334px;height:1.5px;background:var(--ink)}
-.s04 .ms{position:absolute;top:300px;width:222px}
-.s04 .ms i{display:block;width:14px;height:14px;border-radius:50%;background:var(--accent);border:0;margin:28px 0 22px}
-.s04 .ms .when{font:700 15px/1 var(--mono);letter-spacing:1.5px;color:var(--pink);position:absolute;top:0}
-.s04 .ms b{display:block;font:700 34px/1.05 var(--sans);letter-spacing:-1.5px}
-.s04 .ms p{font:500 18px/1.35 var(--sans);color:var(--ink-2);margin-top:10px}
-.s04 .ms p strong{color:var(--ink)}
-/* 05 solución */
-.s05 .flow{position:absolute;left:56px;right:56px;top:236px;display:flex;align-items:stretch;gap:0}
-.s05 .node{flex:1;min-height:250px;background:var(--paper);border:1.5px solid var(--line);border-radius:8px;padding:22px 16px;position:relative}
-.s05 .node .mono{font-size:12px;color:var(--purple);margin-bottom:10px}
-.s05 .node b{display:block;font:700 25px/1.1 var(--sans);letter-spacing:-.5px}
-.s05 .node p{font:500 17px/1.38 var(--sans);color:var(--ink-2);margin-top:8px}
-.s05 .arr{width:34px;display:grid;place-items:center;font:700 26px/1 var(--mono);color:var(--pink)}
-.s05 .node.h{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.s05 .node.h .mono{color:#9db8ff}.s05 .node.h p{color:#d0d3da}
-.s05 .band{position:absolute;left:56px;top:226px;font:600 13px/1 var(--mono);letter-spacing:2px;color:var(--ink-2)}
-.s05 .band2{position:absolute;right:56px;top:226px;font:600 13px/1 var(--mono);letter-spacing:2px;color:var(--ink-2)}
-.s05 .rule-ag{position:absolute;left:56px;top:530px;font:700 34px/1.15 var(--sans);letter-spacing:-1px;width:900px}
-.s05 .meta{position:absolute;left:56px;top:590px;font:500 18px/1.3 var(--sans);color:var(--ink-2)}
-/* 06 palanca legal */
-.s06 .left{position:absolute;left:56px;top:110px;width:520px}
-.s06 .big{font-size:200px;letter-spacing:-9px;margin-top:6px}
-.s06 .left p{font:500 25px/1.3 var(--sans);margin-top:10px}
-.s06 .left small{display:block;font:600 14px/1.4 var(--mono);color:var(--ink-2);margin-top:14px;letter-spacing:.5px}
-.s06 .right{position:absolute;left:640px;right:56px;top:110px;display:flex;flex-direction:column;gap:16px}
-.s06 .card .mono{color:var(--pink);font-size:13px;margin-bottom:8px}
-.s06 .card b{display:block;font:700 26px/1.15 var(--sans);letter-spacing:-.5px}
-.s06 .card p{font:500 17px/1.4 var(--sans);color:var(--ink-2);margin-top:8px}
-.s06 .card.k{border:2px solid var(--purple)}
-.s06 .loc{position:absolute;left:56px;right:56px;top:560px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.s06 .loc .mono{font-size:13px;color:var(--ink-2);margin-right:4px}
-.s06 .loc .chip{font-size:16px;padding:8px 13px}
-/* 07 dónde no jugar */
-.s07 .no{position:absolute;left:0;top:0;bottom:0;width:600px;background:var(--ink);color:var(--cream);padding:110px 56px 0}
-.s07 .no .mono{color:#9db8ff}
-.s07 .no .big{font-size:190px;letter-spacing:-8px;margin-top:10px}
-.s07 .no p{font:500 24px/1.32 var(--sans);margin-top:16px;color:#d8dbe1}
-.s07 .no p b{color:#fff}
-.s07 .no .kt{display:flex;gap:10px;margin-top:26px}
-.s07 .no .chip{border-color:#b9bdc6;color:var(--cream);font-size:17px}
-.s07 .si{position:absolute;left:656px;right:56px;top:110px}
-.s07 .si h2{font-size:46px}
-.s07 .si ul{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:14px}
-.s07 .si li{display:flex;gap:14px;align-items:flex-start;font:500 20px/1.35 var(--sans);color:var(--ink-2)}
-.s07 .si li i{flex:none;font:700 15px/1 var(--mono);color:#ffffff;background:var(--accent);border-radius:6px;padding:7px 8px;font-style:normal;margin-top:2px}
-.s07 .si li b{color:var(--ink);display:block;font-size:22px}
-.s07 .logo{filter:none}
-.s07 .src{left:656px;right:150px}
-.s07 .kicker{left:656px;right:auto}
-.s07 .kicker{color:var(--ink-2)}
-/* 08 modelo */
-.s08 .grid{position:absolute;left:56px;top:212px;width:720px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.s08 .grid .card{padding:16px 18px}
-.s08 .grid .mono{font-size:12px;color:var(--purple);margin-bottom:6px}
-.s08 .grid p{font:500 16.5px/1.35 var(--sans)}
-.s08 .ladder{position:absolute;left:810px;right:56px;top:212px;display:flex;flex-direction:column;gap:12px}
-.s08 .step{border-radius:8px;padding:16px 20px;background:var(--paper);border:1.5px solid var(--line)}
-.s08 .step .mono{font-size:12px;color:var(--ink-2)}
-.s08 .step b{display:block;font:700 25px/1.1 var(--sans);letter-spacing:-.5px;margin-top:6px}
-.s08 .step p{font:500 16px/1.35 var(--sans);color:var(--ink-2);margin-top:6px}
-.s08 .step.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
-.s08 .step.on .sup{color:#9db8ff;border-color:#9db8ff}.s08 .step.on .mono{color:#9db8ff}.s08 .step.on p{color:#d0d3da}
-/* 09 competencia */
-.s09 h2{font-size:50px}
-.s09 table{position:absolute;left:56px;right:56px;top:262px;border-collapse:separate;border-spacing:0;width:1168px}
-.s09 th{font:600 13px/1.25 var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-2);text-align:center;padding:0 8px 12px;border-bottom:2px solid var(--ink)}
-.s09 th:first-child{text-align:left}
-.s09 td{font:600 21px/1.2 var(--sans);padding:13px 8px;border-bottom:1.5px solid var(--line);text-align:center}
-.s09 td:first-child{text-align:left;width:330px}
-.s09 td:first-child small{display:block;font:500 14px/1.3 var(--sans);color:var(--ink-2);margin-top:2px}
-.s09 .y{color:var(--purple);font-size:26px}.s09 .n{color:#c1c4cc;font-size:24px}
-.s09 tr.us td{background:var(--ink);color:var(--cream);border-bottom:0}
-.s09 tr.us td:first-child{border-radius:12px 0 0 12px}.s09 tr.us td:last-child{border-radius:0 12px 12px 0}
-.s09 tr.us td small{color:#c4c8d0}
-.s09 tr.us .y{color:#9db8ff}
-.s09 .moat{position:absolute;left:56px;right:56px;top:612px;font:600 21px/1.3 var(--sans)}
-.s09 .moat span{color:var(--ink-2);font-weight:500}
+/* 02 ejemplo */
+.s02 .head{width:600px}
+.s02 h2{font-size:60px}
+.s02 .head .lead{margin-top:22px}
+.s02 .ticket{position:absolute;right:56px;top:110px;width:520px;border:1.5px solid var(--ink);border-radius:8px;padding:26px 30px;background:#fff}
+.s02 .ticket .top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:6px}
+.s02 .ticket .top b{font:700 15px/1 var(--mono);letter-spacing:2px}
+.s02 .ticket dl{display:grid;grid-template-columns:150px 1fr;row-gap:0}
+.s02 .ticket dt,.s02 .ticket dd{padding:13px 0;border-bottom:1px solid var(--line)}
+.s02 .ticket dt{font:600 13px/1.4 var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-2);padding-top:16px}
+.s02 .ticket dd{font:600 21px/1.3 var(--sans)}
+.s02 .ticket dd.urg{color:var(--accent)}
+.s02 .ticket dl>*:nth-last-child(-n+2){border-bottom:0}
+.s02 .q{position:absolute;left:56px;top:450px;width:600px;font:500 30px/1.25 var(--sans);letter-spacing:-.5px}
+.s02 .q b{color:var(--accent)}
+/* timelines (03 hoy / 05 con nosotros) */
+.tl{position:absolute;left:56px;right:56px;top:262px;display:grid;gap:22px}
+.tl.c5{grid-template-columns:repeat(5,1fr)}
+.tl:before{content:"";position:absolute;left:20px;right:20px;top:20px;height:1.5px;background:var(--line)}
+.tl .st{position:relative}
+.tl .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 16px/1 var(--mono);background:#fff;border:1.5px solid var(--ink);color:var(--ink);position:relative}
+.tl.nos .n{background:var(--accent);border-color:var(--accent);color:#fff}
+.tl.nos .st.h .n{background:var(--ink);border-color:var(--ink)}
+.tl .who{display:block;font:600 12.5px/1.2 var(--mono);letter-spacing:1.8px;text-transform:uppercase;color:var(--ink-2);margin:22px 0 8px}
+.tl.nos .who{color:var(--accent)}
+.tl.nos .st.h .who{color:var(--ink)}
+.tl b{display:block;font:700 25px/1.12 var(--sans);letter-spacing:-.5px}
+.tl p{font:500 17px/1.4 var(--sans);color:var(--ink-2);margin-top:10px}
+.tl p strong{color:var(--ink);font-weight:700}
+.tl .sup{margin:8px 0 0}
+.verdict{position:absolute;left:56px;right:56px;top:560px;padding-top:18px;border-top:1px solid var(--line);font:600 24px/1.3 var(--sans);letter-spacing:-.3px}
+.verdict span{color:var(--ink-2);font-weight:500}
+.verdict.nos{color:var(--accent)}
+.tag-hoy,.tag-nos{display:inline-block;font:700 13px/1 var(--mono);letter-spacing:2px;padding:7px 10px 6px;border-radius:4px;margin-bottom:16px}
+.tag-hoy{background:var(--paper);border:1px solid var(--line);color:var(--ink-2)}
+.tag-nos{background:var(--accent);color:#fff}
+/* 04 dolor */
+.s04 .three{position:absolute;left:56px;right:56px;top:240px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.s04 .w{border-top:2px solid var(--ink);padding-top:22px}
+.s04 .w b{display:block;font:700 76px/1 var(--sans);letter-spacing:-3px}
+.s04 .w p{font:500 20px/1.4 var(--sans);color:var(--ink-2);margin-top:16px}
+.s04 .but{position:absolute;left:56px;right:56px;top:520px;background:var(--ink);color:#fff;border-radius:8px;padding:24px 30px;font:600 28px/1.25 var(--sans);letter-spacing:-.5px}
+.s04 .but span{color:#9db8ff}
+/* 06 tabla */
+.s06 table{position:absolute;left:56px;top:224px;width:1168px;border-collapse:separate;border-spacing:0}
+.s06 th{font:700 14px/1 var(--mono);letter-spacing:2px;text-transform:uppercase;text-align:left;padding:0 18px 14px;border-bottom:2px solid var(--ink)}
+.s06 th.nos{color:var(--accent)}
+.s06 td{font:500 20px/1.3 var(--sans);padding:15px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.s06 td:first-child{font:600 14px/1.4 var(--mono);letter-spacing:1px;text-transform:uppercase;color:var(--ink-2);width:290px;padding-top:19px}
+.s06 td.h{color:var(--ink-2)}
+.s06 td.nos{font-weight:700;background:#f2f5fc}
+.s06 td .sup{margin-left:6px}
+/* 07 plata */
+.s07 .cols{position:absolute;left:56px;right:56px;top:220px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.s07 .c{border:1.5px solid var(--line);border-radius:8px;padding:28px 30px}
+.s07 .c.on{border-color:var(--accent);border-width:2px}
+.s07 .c .mono{font-size:13px;color:var(--ink-2)}
+.s07 .c.on .mono{color:var(--accent)}
+.s07 .c b{display:block;font:700 40px/1.05 var(--sans);letter-spacing:-1.5px;margin-top:12px}
+.s07 .c p{font:500 20px/1.4 var(--sans);color:var(--ink-2);margin-top:14px}
+.s07 .c p strong{color:var(--ink)}
+.s07 .ex{position:absolute;left:56px;right:56px;top:470px;display:flex;align-items:baseline;gap:22px;border-top:1px solid var(--line);padding-top:22px}
+.s07 .ex .mono{font-size:13px;color:var(--ink-2);flex:none}
+.s07 .ex .amt{font:600 30px/1.2 var(--sans);letter-spacing:-.5px}
+.s07 .ex .amt b{color:var(--accent)}
+.s07 .ex .mono{font-size:14px}
+/* 08 por qué ahora */
+.s08 .four{position:absolute;left:56px;right:56px;top:250px;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.s08 .k{border-top:2px solid var(--ink);padding-top:20px}
+.s08 .k .mono{font-size:13px;color:var(--accent)}
+.s08 .k b{display:block;font:700 34px/1.08 var(--sans);letter-spacing:-1px;margin-top:12px}
+.s08 .k p{font:500 21px/1.42 var(--sans);color:var(--ink-2);margin-top:12px}
+.s08 .k.ai{border-top-color:var(--accent)}
+/* 09 tamaño */
+.s09 .lbl{position:absolute;left:56px;top:110px;color:var(--accent)}
+.s09 .big{position:absolute;left:50px;top:150px;font-size:180px;letter-spacing:-7px;white-space:nowrap}
+.s09 .cap{position:absolute;left:58px;top:340px;font:500 28px/1.3 var(--sans)}
+.s09 .row{position:absolute;left:56px;right:56px;top:430px;display:grid;grid-template-columns:330px 1fr;gap:40px;border-top:1px solid var(--line);padding-top:26px}
+.s09 .row b{display:block;font:700 72px/1 var(--sans);letter-spacing:-3px;color:var(--accent)}
+.s09 .row .l{font:500 20px/1.3 var(--sans);color:var(--ink-2);margin-top:8px}
+.s09 .row .gap{font:500 20px/1.45 var(--sans);color:var(--ink-2);padding-top:6px}
+.s09 .row .gap strong{color:var(--ink)}
 /* 10 riesgos */
-.s10 .left{position:absolute;left:56px;top:110px;width:500px}
-.s10 .left .mono{color:var(--pink)}
-.s10 .big{font-size:170px;letter-spacing:-7px;margin-top:8px}
-.s10 .left p{font:500 23px/1.32 var(--sans);margin-top:12px}
-.s10 .left small{display:block;font:500 16px/1.4 var(--sans);color:var(--ink-2);margin-top:14px}
-.s10 .rows{position:absolute;left:600px;right:56px;top:110px;display:flex;flex-direction:column;gap:14px}
-.s10 .r{display:grid;grid-template-columns:1fr;gap:6px;padding:16px 20px;border-radius:8px;background:var(--paper);border:1.5px solid var(--line)}
-.s10 .r b{font:700 23px/1.15 var(--sans);letter-spacing:-.5px}
-.s10 .r p{font:500 16.5px/1.38 var(--sans);color:var(--ink-2)}
-.s10 .r p em{font-style:normal;color:var(--purple);font-weight:700}
-/* 11 plan */
-.s11 .phases{text-align:left;position:absolute;left:56px;right:56px;top:206px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.s11 .phase{border-top:2px solid var(--ink);padding-top:18px;display:flex;flex-direction:column;height:350px}
-.s11 .phase .mono{font-size:13px;color:var(--ink-2)}
-.s11 .phase b{display:block;font:700 32px/1.05 var(--sans);letter-spacing:-1px;margin-top:10px}
-.s11 .phase ul{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:9px}
-.s11 .phase li{font:500 19px/1.35 var(--sans);color:var(--ink-2);padding-left:16px;position:relative}
-.s11 .phase li:before{content:"";position:absolute;left:0;top:12px;width:8px;height:2px;background:var(--accent)}
-.s11 .phase .goal{margin-top:auto;font:600 18px/1.35 var(--sans);background:var(--paper);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px}
-/* 12 próximos pasos */
-.s12 .head h2{font-size:62px}
-.s12 .three{position:absolute;left:56px;right:56px;top:250px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.s12 .t{border:1.5px solid #30343e;border-radius:8px;padding:26px 26px 24px;background:#1d2028}
-.s12 .t .big{font-size:120px;letter-spacing:-5px}
-.s12 .t b{display:block;font:700 28px/1.1 var(--sans);margin-top:10px;letter-spacing:-.5px}
-.s12 .t p{font:500 17px/1.4 var(--sans);color:#c4c8d0;margin-top:10px}
-.s12 .ask{position:absolute;left:56px;right:56px;top:566px;font:600 23px/1.3 var(--sans);color:#fff}
-.s12 .ask span{color:#b9bdc6;font-weight:500}
-.dark .counter{color:#b9bdc6}
+.s10 .rows{position:absolute;left:56px;right:56px;top:220px;display:flex;flex-direction:column}
+.s10 .r{display:grid;grid-template-columns:420px 1fr 360px;gap:30px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.s10 .r:last-child{border-bottom:1px solid var(--line)}
+.s10 .r b{font:700 27px/1.15 var(--sans);letter-spacing:-.5px}
+.s10 .r p{font:500 18px/1.42 var(--sans);color:var(--ink-2)}
+.s10 .r .fix{font:600 18px/1.42 var(--sans);color:var(--accent)}
+/* 11 próximos pasos */
+.s11 .head h2{font-size:62px}
+.s11 .three{position:absolute;left:56px;right:56px;top:250px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.s11 .t{border:1.5px solid #30343e;border-radius:8px;padding:26px 26px 24px;background:#1d2028}
+.s11 .t .big{font-size:120px;letter-spacing:-5px}
+.s11 .t b{display:block;font:700 28px/1.1 var(--sans);margin-top:10px;letter-spacing:-.5px}
+.s11 .t p{font:500 17px/1.4 var(--sans);color:#c4c8d0;margin-top:10px}
+.s11 .ask{position:absolute;left:56px;right:56px;top:566px;font:600 23px/1.3 var(--sans);color:#fff}
+.s11 .ask span{color:#b9bdc6;font-weight:500}
+/* divisor anexo */
+.sdiv .copy{position:absolute;left:56px;top:250px}
+.sdiv h2{font-size:96px;letter-spacing:-4px}
+.sdiv p{font:500 24px/1.4 var(--sans);color:var(--ink-2);margin-top:18px}
+
+/* anexo */
+.a1 .no{position:absolute;left:0;top:0;bottom:0;width:600px;background:var(--ink);color:var(--cream);padding:110px 56px 0}
+.a1 .no .mono{color:#9db8ff}
+.a1 .no .big{font-size:190px;letter-spacing:-8px;margin-top:10px}
+.a1 .no p{font:500 24px/1.32 var(--sans);margin-top:16px;color:#d8dbe1}
+.a1 .no p b{color:#fff}
+.a1 .no .kt{display:flex;gap:10px;margin-top:26px}
+.a1 .no .chip{border-color:#b9bdc6;color:var(--cream);font-size:17px}
+.a1 .si{position:absolute;left:656px;right:56px;top:110px}
+.a1 .si h2{font-size:46px}
+.a1 .si ul{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:14px}
+.a1 .si li{display:flex;gap:14px;align-items:flex-start;font:500 20px/1.35 var(--sans);color:var(--ink-2)}
+.a1 .si li i{flex:none;font:700 15px/1 var(--mono);color:#ffffff;background:var(--accent);border-radius:6px;padding:7px 8px;font-style:normal;margin-top:2px}
+.a1 .si li b{color:var(--ink);display:block;font-size:22px}
+.a1 .logo{filter:none}
+.a1 .src{left:656px;right:150px}
+.a1 .kicker{left:656px;right:auto}
+.a1 .kicker{color:var(--ink-2)}
+.a2 .grid{position:absolute;left:56px;top:212px;width:720px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.a2 .grid .card{padding:16px 18px}
+.a2 .grid .mono{font-size:12px;color:var(--purple);margin-bottom:6px}
+.a2 .grid p{font:500 16.5px/1.35 var(--sans)}
+.a2 .ladder{position:absolute;left:810px;right:56px;top:212px;display:flex;flex-direction:column;gap:12px}
+.a2 .step{border-radius:8px;padding:16px 20px;background:var(--paper);border:1.5px solid var(--line)}
+.a2 .step .mono{font-size:12px;color:var(--ink-2)}
+.a2 .step b{display:block;font:700 25px/1.1 var(--sans);letter-spacing:-.5px;margin-top:6px}
+.a2 .step p{font:500 16px/1.35 var(--sans);color:var(--ink-2);margin-top:6px}
+.a2 .step.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.a2 .step.on .sup{color:#9db8ff;border-color:#9db8ff}.a2 .step.on .mono{color:#9db8ff}.a2 .step.on p{color:#d0d3da}
+.a3 h2{font-size:50px}
+.a3 table{position:absolute;left:56px;right:56px;top:262px;border-collapse:separate;border-spacing:0;width:1168px}
+.a3 th{font:600 13px/1.25 var(--mono);letter-spacing:1.5px;text-transform:uppercase;color:var(--ink-2);text-align:center;padding:0 8px 12px;border-bottom:2px solid var(--ink)}
+.a3 th:first-child{text-align:left}
+.a3 td{font:600 21px/1.2 var(--sans);padding:13px 8px;border-bottom:1.5px solid var(--line);text-align:center}
+.a3 td:first-child{text-align:left;width:330px}
+.a3 td:first-child small{display:block;font:500 14px/1.3 var(--sans);color:var(--ink-2);margin-top:2px}
+.a3 .y{color:var(--purple);font-size:26px}.a3 .n{color:#c1c4cc;font-size:24px}
+.a3 tr.us td{background:var(--ink);color:var(--cream);border-bottom:0}
+.a3 tr.us td:first-child{border-radius:12px 0 0 12px}.a3 tr.us td:last-child{border-radius:0 12px 12px 0}
+.a3 tr.us td small{color:#c4c8d0}
+.a3 tr.us .y{color:#9db8ff}
+.a3 .moat{position:absolute;left:56px;right:56px;top:612px;font:600 21px/1.3 var(--sans)}
+.a3 .moat span{color:var(--ink-2);font-weight:500}
 </style></head>
 <body>
 <div class="stage">
@@ -156,100 +166,173 @@
  <img class="logo mono-logo" src="assets/jujuydev-lockup-white.png" alt="jujuy.dev">
  <p class="kicker">Propuesta · <b>dic 2026</b></p>
  <div class="copy">
-  <p class="mono">Startup · Jujuy · Corredor Bioceánico</p>
-  <h1>Trading <span class="g">agéntico</span> de insumos mineros por el Corredor Bioceánico</h1>
-  <p class="lead">Agentes que cotizan, importan y entregan la <b>cola larga</b> del litio, con un proveedor local jujeño que firma.</p>
+  <p class="mono">Trading agéntico de insumos mineros · Corredor Bioceánico</p>
+  <h1>Una pyme jujeña que cotiza y trae insumos para las mineras <span class="g">más rápido</span>, porque el trabajo pesado lo hacen agentes de IA.</h1>
  </div>
- <div class="who"><div><b>Franco Agustín Durán</b><span>Fundador de jujuy.dev · San Salvador de Jujuy</span></div></div>
- <aside class="notes"><p>Gracias por el tiempo. Lo que les traigo es una idea de startup, investigada pero todavía sin validar con clientes.</p><p>En una frase: usar agentes de IA para que una empresa jujeña cotice, importe por el Corredor Bioceánico y entregue en mina la "cola larga" de compras de las mineras de litio: repuestos, EPP, consumibles.</p><p>Al final les voy a pedir algo concreto: ayudarnos con los próximos pasos de validación, no plata para importar.</p></aside>
+ <div class="who"><b>Franco Agustín Durán</b><span>Fundador de jujuy.dev · San Salvador de Jujuy</span></div>
+ <aside class="notes"><p>Les cuento la idea en una frase: una pyme jujeña que cotiza y trae insumos para las mineras de litio más rápido que hoy, porque el trabajo pesado, buscar proveedores, calcular flete y aduana, armar la cotización, lo hacen agentes de inteligencia artificial.</p><p>Para que se entienda, les voy a contar una compra de punta a punta: cómo se hace hoy y cómo se haría con nosotros.</p></aside>
 </section>
 
 <!-- 02 -->
-<section class="slide s02" data-title="El problema">
- <p class="kicker"><b>02</b> · El problema</p>
- <div class="head"><div class="rule"></div><h2>Las mineras de litio compran mucho. La cola larga se compra <span class="g">lento y a mano</span>.</h2></div>
- <div class="tail"><span class="chip solid">Repuestos</span><span class="chip">EPP</span><span class="chip">Consumibles</span><span class="chip">Neumáticos · filtros</span></div>
- <p class="why">Cotizar <b>puesto en mina</b> es NCM, arancel, flete, tránsito, seguro, plazos, normativa de peligrosos y certificados: trabajo <b>repetitivo, documental y multi-fuente</b>.<br><br>Y una parada por falta de repuesto frena la producción.</p>
- <div class="num"><p class="mono">Logística de entrada</p><div class="big g">6,8</div><p><b>viajes de abastecimiento</b> por cada viaje de exportación de producto terminado.</p><p style="font-size:18px;color:#b9bdc6">Solo insumos productivos; más con alimentos, EPP y combustible.</p></div>
- <p class="src">Fuentes: <a href="https://cfi.org.ar/uploads/2026/09/Plan-Logistica-Minera-Litio-Informe-final_251_0.pdf">CFI, Plan Logística Minera del Litio, sec. 6.4</a> · <a href="https://matchindustrias.com.ar/">Match Industrias (autodeclarado)</a> · startup-trading-agentica.md §1, §3.2</p>
- <aside class="notes"><p>El problema no es el gran volumen de reactivos: eso ya tiene dueño. El problema es todo lo demás.</p><p>El CFI calcula que por cada camión que sale con carbonato entran unos 6,8 con insumos productivos. La logística de entrada es el flujo grande.</p><p>Dentro de eso está la cola larga: repuestos, EPP, consumibles, neumáticos, filtros. Cada pedido exige armar una cotización puesta en mina con NCM, arancel, flete, paso fronterizo, seguro y certificados. Es trabajo repetitivo y documental, y hoy se hace a mano.</p><p>Y es el rubro donde el comprador paga por no parar: Match Industrias lo vende con el ejemplo de "una bomba sin repuesto compromete tu producción" (dato autodeclarado).</p></aside>
+<section class="slide s02" data-title="Una minera necesita un repuesto">
+ <p class="kicker"><b>01</b> · El ejemplo</p>
+ <div class="head"><div class="rule"></div><h2>Una minera necesita un <span class="g">repuesto</span>.</h2><p class="lead">Un proyecto de litio en la Puna jujeña. La flota de camiones no puede parar.</p></div>
+ <div class="ticket">
+  <div class="top"><b>PEDIDO DE COMPRA</b><span class="sup" style="margin:0">ilustrativo</span></div>
+  <dl>
+   <dt>Proyecto</dt><dd>Salar de litio en la Puna</dd>
+   <dt>Qué necesita</dt><dd>Filtros y frenos para camiones + EPP</dd>
+   <dt>Dónde</dt><dd>Puesto en mina, en la Puna</dd>
+   <dt>Urgencia</dt><dd class="urg">Alta: sin repuesto, se frena</dd>
+  </dl>
+ </div>
+ <p class="q">¿Cómo se compra esto <b>hoy</b>?</p>
+ <p class="src">Ejemplo ilustrativo, armado con los rubros de startup-trading-agentica.md §3.2 y §6 (repuestos de flota pesada, EPP).</p>
+ <aside class="notes"><p>Arranquemos con un ejemplo. Es inventado para explicar, pero los rubros son reales.</p><p>Un proyecto de litio en la Puna necesita filtros y frenos para su flota de camiones, más ropa y elementos de seguridad. Todo tiene que llegar puesto en la mina, en plena Puna. Y es urgente: si no llega el repuesto, el camión no anda y la operación se frena.</p><p>¿Cómo se compra esto hoy?</p></aside>
 </section>
 
 <!-- 03 -->
-<section class="slide s03" data-title="El mercado">
- <p class="kicker"><b>03</b> · El mercado</p>
- <p class="mono lbl" style="color:var(--pink)">Una sola operadora · Argentina · 2025/26</p>
- <div class="big"><span style="font-size:.42em;letter-spacing:-2px">USD</span> <span class="g">696,2 M</span></div>
- <p class="cap">en órdenes de compra de <b>Rio Tinto</b> en Argentina.</p>
- <div class="stats">
-  <div class="stat"><b>50%</b><span>a empresas del NOA</span></div>
-  <div class="stat"><b>79%</b><span>a proveedores argentinos</span></div>
-  <div class="stat"><b>1.805</b><span>proveedores</span></div>
+<section class="slide s03" data-title="Hoy">
+ <p class="kicker"><b>02</b> · Cómo compra hoy</p>
+ <div class="head"><span class="tag-hoy">HOY</span><h2>Cómo compra hoy una minera</h2></div>
+ <div class="tl c5 hoy">
+  <div class="st"><div class="n">1</div><span class="who">Compras de la minera</span><b>Pide cotización</b><p>En su <strong>portal de proveedores</strong> (Rio Tinto tiene uno para todos sus proyectos) y al registro provincial.</p></div>
+  <div class="st"><div class="n">2</div><span class="who">La ley</span><b>Tiene que comprar local</b><p><strong>≥70%</strong> a proveedores locales inscriptos (Jujuy, Dec. 290-DEyP/2024).</p></div>
+  <div class="st"><div class="n">3</div><span class="who">La pyme local</span><b>No lo tiene</b><p>Sale a buscarlo a <strong>Buenos Aires, Chile o Brasil</strong>.</p><span class="sup">lectura propia</span></div>
+  <div class="st"><div class="n">4</div><span class="who">La pyme local</span><b>Cotiza flete y aduana</b><p>A mano, proveedor por proveedor: NCM, arancel, flete, seguro.</p></div>
+  <div class="st"><div class="n">5</div><span class="who">La pyme local</span><b>Recién responde</b><p><strong>Días</strong> después del pedido.</p><span class="sup">supuesto</span></div>
  </div>
- <div class="ops"><p class="mono">Otros compradores en el NOA</p><div class="row">
-  <span class="chip">Minera Exar</span><span class="chip">Eramet · Eramine</span><span class="chip">Ganfeng · Mariana</span><span class="chip">Zijin · Liex</span><span class="chip">Posco</span><span class="chip">Galan</span></div></div>
- <p class="gap"><b>Hueco:</b> no hay cifra pública del gasto en MRO, EPP y repuestos. Es lo primero que medimos en las entrevistas.</p>
- <p class="src">Fuentes: <a href="https://www.eltribuno.com/mineria/2026-10-11-1-10-0-rio-tinto-lanzo-portal-de-registro-de-proveedores">El Tribuno, 11/10/2026</a> · datos/operadores_litio_noa.csv · startup-trading-agentica.md §2</p>
- <aside class="notes"><p>Para dimensionar: solo Rio Tinto emitió 696,2 millones de dólares en órdenes de compra en Argentina en 2025/26. La mitad fue a empresas del NOA y el 79% a proveedores argentinos, sobre 1.805 proveedores. Dato de prensa, El Tribuno.</p><p>Rio Tinto concentra Olaroz, Fénix, Sal de Vida y Rincón: un portal y una mesa de compras cubren 4 de unos 11 proyectos.</p><p>Además están Exar, Eramet, Ganfeng en Mariana, Zijin, Posco y Galan.</p><p>Honestidad: no tengo el desglose por rubro. Cuánto de eso es cola larga no es público; es la primera pregunta de las entrevistas.</p></aside>
+ <p class="verdict">Resultado: la minera espera. <span>Y mientras, el camión está parado.</span></p>
+ <p class="src">Fuentes: <a href="https://www.eltribuno.com/mineria/2026-10-11-1-10-0-rio-tinto-lanzo-portal-de-registro-de-proveedores">El Tribuno, 11/10/2026 (portal Rio Tinto)</a> · <a href="https://boletinoficial.jujuy.gob.ar/?p=282912">Boletín Oficial Jujuy (Dec. 290-DEyP/2024)</a> · startup-trading-agentica.md §1, §4</p>
+ <aside class="notes"><p>Hoy pasa esto. Compras de la minera pide cotización en su portal de proveedores; Rio Tinto, por ejemplo, tiene un solo portal para todos sus proyectos. Y por ley, en Jujuy, tiene que comprar al menos el setenta por ciento a proveedores locales inscriptos.</p><p>La pyme local muchas veces no tiene el producto, así que sale a buscarlo a Buenos Aires, Chile o Brasil, cotiza flete, mira la aduana, y recién ahí responde. Que tarde días es mi lectura, no un dato medido.</p></aside>
 </section>
 
 <!-- 04 -->
-<section class="slide s04" data-title="Por qué ahora">
- <p class="kicker"><b>04</b> · Por qué ahora</p>
- <div class="head"><div class="rule"></div><h2>El corredor se está <span class="g">digitalizando</span> ahora.</h2></div>
- <div class="line"></div>
- <div class="ms" style="left:56px"><span class="when">JUL 2026</span><i></i><b>Jama · Sico</b><p>Pasos operativos; <strong>Sico reabrió a cargas</strong>.</p></div>
- <div class="ms" style="left:298px"><span class="when">30/07/2026</span><i></i><b>TIR</b><p>La convención <strong>rige para Brasil</strong>.</p></div>
- <div class="ms" style="left:540px"><span class="when">01/12/2026</span><i></i><b>MIC/DTA · CRT</b><p><strong>Electrónicos</strong> en Brasil (CCT + Duimp).</p></div>
- <div class="ms" style="left:782px"><span class="when">11/12/2026</span><i></i><b>Simulador</b><p>Lanzamiento del simulador de <strong>Infra S.A.</strong>; ya en línea, con API de estado de pasos.</p></div>
- <div class="ms" style="left:1024px;width:200px"><span class="when">1.ER TRIM 2027</span><i></i><b>93%</b><p>Puente <strong>Porto Murtinho</strong>–Carmelo Peralta.</p></div>
- <p class="src">Fuentes: <a href="https://www.eltribuno.com/salta/2026-7-11-16-59-0-reabrieron-el-paso-de-sico-para-cargas-y-particulares-un-punto-clave-para-la-mineria-y-el-comercio">El Tribuno (Sico)</a> · <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13044.htm">Decreto 13.044/2026</a> · <a href="https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/sistemas/cct-importacao-modal-rodoviario/perguntas-e-respostas-cct-rodoviario">Receita Federal</a> · <a href="https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/brasil-e-chile-avancam-em-entendimentos-sobre-transporte-rodoviario-internacional-e-corredor-bioceanico">ANTT</a> · <a href="https://www.campograndenews.com.br/economia/com-93-de-execucao-ponte-bioceanica-deve-ficar-pronta-ate-marco">Campo Grande News, 29/11/2026</a></p>
- <aside class="notes"><p>¿Por qué ahora? Porque el corredor se está volviendo digital y legible para un software.</p><p>Jama y Sico están operativos; Sico reabrió a cargas en julio de 2026. Brasil entró al TIR, vigente desde el 30 de julio. Desde el 1 de diciembre Brasil exige MIC/DTA y CRT electrónicos.</p><p>El 11 de diciembre se lanza oficialmente en Brasilia el simulador de Infra S.A.; ya está en línea y tiene un endpoint con el estado de los pasos: una fuente que un agente puede consultar.</p><p>Y el puente Porto Murtinho–Carmelo Peralta va 93%, con conclusión prevista para el primer trimestre de 2027. Ojo: con accesos y aduana, la operación plena se va a 2027-2028. El tramo brasileño es hipótesis; la ventaja concreta hoy es Chile.</p></aside>
+<section class="slide s04" data-title="El dolor">
+ <p class="kicker"><b>03</b> · El dolor</p>
+ <div class="head"><div class="rule"></div><h2>Comprar así es…</h2></div>
+ <div class="three">
+  <div class="w"><b>Lento</b><p>Días entre el pedido y la cotización. <span class="sup">supuesto</span></p></div>
+  <div class="w"><b>Caro</b><p>Flete, aduana e intermediarios se cotizan por separado, sin comparar rutas.</p></div>
+  <div class="w"><b>Manual</b><p>NCM, arancel, flete, seguro, certificados: todo a mano, pedido por pedido.</p></div>
+ </div>
+ <p class="but">Y la minera <span>igual tiene que comprar local</span>: no puede saltearse a la pyme.</p>
+ <p class="src">Fuentes: startup-trading-agentica.md §1 (por qué agentes), §4.1 (compre local ≥70%) · "Lento" es lectura propia, no medida</p>
+ <aside class="notes"><p>Entonces, comprar así es lento, caro y manual.</p><p>Lento, porque entre el pedido y la respuesta pasan días; de nuevo, es mi lectura. Caro, porque cada flete, cada trámite y cada intermediario se cotiza por separado. Y manual, porque alguien tiene que buscar el código de aduana, el arancel, el flete y los certificados, pedido por pedido.</p><p>Y la minera no puede saltearse a la pyme: igual tiene que comprar local.</p></aside>
 </section>
 
 <!-- 05 -->
-<section class="slide s05" data-title="La solución">
- <p class="kicker"><b>05</b> · La solución</p>
- <div class="head"><div class="rule"></div><h2>Agentes <span class="g">preparan</span>. Una persona cierra.</h2></div>
- <div class="flow">
-  <div class="node"><p class="mono">01 · Intake</p><b>Pedido</b><p>Lee el mail o WhatsApp y estructura el pedido.</p></div>
-  <div class="arr">→</div>
-  <div class="node"><p class="mono">02 · Sourcing</p><b>Proveedores</b><p>Compara 3–5 en Chile, Brasil y Argentina.</p></div>
-  <div class="arr">→</div>
-  <div class="node"><p class="mono">03 · Normativa</p><b>NCM y arancel</b><p>Por origen; si es peligroso o necesita licencia.</p></div>
-  <div class="arr">→</div>
-  <div class="node"><p class="mono">04 · Costo</p><b>Puesto en mina</b><p>Tributos, flete, pasos, seguro.</p></div>
-  <div class="arr">→</div>
-  <div class="node"><p class="mono">05 · Corredor</p><b>Logística y aduana</b><p>Carpeta MIC/DTA, Jama/Sico.</p></div>
-  <div class="arr">→</div>
-  <div class="node h"><p class="mono">06 · Persona</p><b>Aprueba y cierra</b><p>Firma, paga, declara, controla calidad.</p></div>
+<section class="slide s05" data-title="Con nosotros">
+ <p class="kicker"><b>04</b> · Cómo compraría con nosotros</p>
+ <div class="head"><span class="tag-nos">CON NOSOTROS</span><h2>Cómo compraría <span class="g">con nosotros</span></h2></div>
+ <div class="tl c5 nos">
+  <div class="st"><div class="n">1</div><span class="who">La minera</span><b>Pide igual que siempre</b><p>Por su portal, mail o WhatsApp. <strong>No cambia nada</strong> de su lado.</p></div>
+  <div class="st"><div class="n">2</div><span class="who">Agentes de IA</span><b>Buscan y comparan</b><p>Proveedores en <strong>Chile, Brasil, Paraguay</strong> y Argentina.</p></div>
+  <div class="st"><div class="n">3</div><span class="who">Agentes de IA</span><b>Arman la cotización</b><p>Flete por <strong>Jama o Sico</strong>, aduana y precio puesto en mina.</p></div>
+  <div class="st h"><div class="n">4</div><span class="who">Una persona</span><b>Revisa y aprueba</b><p>Nada sale sin su firma.</p></div>
+  <div class="st h"><div class="n">5</div><span class="who">Nosotros</span><b>Entregamos como local</b><p>Asociados a una <strong>pyme jujeña inscripta</strong> (art. 5).</p></div>
  </div>
- <p class="rule-ag">Nada sale al cliente sin aprobación humana.</p>
- <p class="meta">Meta del piloto: cotización puesta en mina en 24–48 h <span class="sup">supuesto</span></p>
- <p class="src">Fuente: startup-trading-agentica.md §9 (agentes y personas), §7 (propuesta de valor), §11 (fase 1)</p>
- <aside class="notes"><p>La solución es un equipo de agentes con una persona al final.</p><p>Intake lee el pedido del comprador por mail o WhatsApp. Sourcing busca y compara 3 a 5 proveedores en Chile, Brasil y Argentina. Un agente propone la NCM y el arancel según el origen, y marca si es peligroso. Otro calcula el costo puesto en mina con tributos, flete, pasos y seguro. Y el de logística arma la carpeta MIC/DTA y monitorea Jama y Sico.</p><p>La persona firma, paga, declara en aduana, controla la calidad y cierra con el comprador. El despachante valida la clasificación. En el piloto nada sale al cliente sin aprobación humana.</p><p>La meta de 24-48 h por cotización es un objetivo a medir, no un dato.</p></aside>
+ <p class="verdict nos">Resultado: cotización en 24–48 h, como proveedor local. <span class="sup">meta · supuesto</span></p>
+ <p class="src">Fuentes: startup-trading-agentica.md §9 (agentes y personas), §4.1 (art. 5, Dec. 290-DEyP/2024), §11 (meta 24–48 h)</p>
+ <aside class="notes"><p>Con nosotros, la minera pide igual que siempre: no cambia nada de su lado.</p><p>Nuestros agentes buscan el producto en Chile, Brasil, Paraguay o Argentina, comparan precios, calculan el flete por Jama o Sico y la aduana, y arman la cotización puesta en mina. Una persona la revisa y la aprueba. Y como vamos asociados a una pyme jujeña inscripta, la ley nos cuenta como proveedor local. La meta es cotizar en 24 a 48 horas; todavía hay que probarlo.</p></aside>
 </section>
 
 <!-- 06 -->
-<section class="slide s06" data-title="La palanca legal">
- <p class="kicker"><b>06</b> · La palanca legal</p>
- <div class="left">
-  <p class="mono" style="color:var(--pink)">Compre local · Jujuy</p>
-  <div class="big g">≥70%</div>
-  <p>del monto anual de las mineras va a <b>proveedores locales inscriptos</b>.</p>
-  <small>Decreto Acuerdo 290-DEyP/2024 · Salta también pide ≥70% (Ley 8.164)</small>
- </div>
- <div class="right">
-  <div class="card k"><p class="mono">Art. 5 · último párrafo</p><b>Un foráneo que se asocia con un local cuenta como local</b><p>Para bienes no críticos que no se ofrecen en la provincia. Es la puerta legal del modelo.</p></div>
-  <div class="card"><p class="mono">Derecho a igualar</p><b>Hasta 10% más caro → 48 h para ajustar</b><p>La minera debe pedirle el ajuste al proveedor local. Un agente arma la contraoferta a tiempo.</p></div>
- </div>
- <div class="loc"><span class="mono">Quién es local:</span><span class="chip">≥2 años de domicilio</span><span class="chip">≥50% del capital</span><span class="chip">≥70% de la nómina</span><span class="chip">UTE con ≥30% local</span></div>
- <p class="src">Fuentes: <a href="https://boletinoficial.jujuy.gob.ar/?p=282912">Boletín Oficial Jujuy (Dec. 290-DEyP/2024)</a> · <a href="https://proveedores.registrominero.jujuy.gob.ar/Reglamento%20Registro%20de%20Proveedores%20Mineros.pdf">Reglamento del Registro de Proveedores Mineros</a> · <a href="https://produccionsalta.gob.ar/producto/registro-provincial-de-proveedores-locales-de-empresas-mineras-2/">Producción Salta</a></p>
- <aside class="notes"><p>Esta es la palanca que un trader de Buenos Aires o Santiago no tiene.</p><p>El Decreto Acuerdo 290 de 2024 obliga a las mineras en Jujuy a contratar al menos el 70% del monto anual con proveedores locales inscriptos. Salta tiene una regla parecida.</p><p>El artículo 5, último párrafo, permite que un foráneo que se asocia con un local sea considerado local, para bienes no críticos que no se ofrecen en la provincia. Una empresa jujeña inscripta que importa por el corredor cuenta como local.</p><p>Además existe el derecho a igualar: si el local no supera en más de 10% una oferta extraprovincial, la minera le pide ajuste y tiene 48 horas. Un agente que arme la contraoferta en menos de 48 horas convierte la regla en ventaja; esto es hipótesis.</p><p>Requisitos de local: 2 años de domicilio, mayoría de capital y 70% de nómina en Jujuy, o UTE con 30% local.</p></aside>
+<section class="slide s06" data-title="Hoy vs con nosotros">
+ <p class="kicker"><b>05</b> · Hoy vs con nosotros</p>
+ <div class="head"><div class="rule"></div><h2>Lo mismo, <span class="g">más rápido</span>.</h2></div>
+ <table>
+  <thead><tr><th></th><th>Hoy</th><th class="nos">Con nosotros</th></tr></thead>
+  <tbody>
+   <tr><td>Quién busca</td><td class="h">La pyme, a mano, de a un proveedor</td><td class="nos">Agentes, en 4 países a la vez</td></tr>
+   <tr><td>Cuánto tarda</td><td class="h">Días <span class="sup">supuesto</span></td><td class="nos">24–48 h <span class="sup">meta</span></td></tr>
+   <tr><td>Logística y aduana</td><td class="h">Se cotiza por separado</td><td class="nos">Agentes la arman; el despachante valida</td></tr>
+   <tr><td>Quién decide</td><td class="h">Compras de la minera</td><td class="nos">Compras de la minera (no cambia)</td></tr>
+   <tr><td>¿Cuenta como local?</td><td class="h">Sí, si es pyme inscripta</td><td class="nos">Sí, asociados a pyme inscripta</td></tr>
+  </tbody>
+ </table>
+ <p class="src">Fuente: startup-trading-agentica.md §4, §9, §11 · Tiempos: supuestos a medir en el piloto</p>
+ <aside class="notes"><p>Puesto lado a lado: hoy busca la pyme, a mano, de a un proveedor; con nosotros buscan los agentes en cuatro países a la vez. Hoy tarda días; nuestra meta es 24 a 48 horas. Hoy la logística y la aduana se cotizan aparte; con nosotros las arman los agentes y el despachante valida.</p><p>Lo que no cambia: decide compras de la minera, y sigue contando como compra local.</p></aside>
 </section>
 
 <!-- 07 -->
-<section class="slide s07" data-title="Dónde no jugar">
+<section class="slide s07" data-title="Cómo ganamos plata">
+ <p class="kicker"><b>06</b> · Cómo ganamos plata</p>
+ <div class="head"><div class="rule"></div><h2>Cobramos por <span class="g">cada compra gestionada</span>.</h2></div>
+ <div class="cols">
+  <div class="c on"><p class="mono">Al inicio</p><b>Fee por compra</b><p>Sin comprar stock: <strong>3–6% del CIF</strong> + gastos. <span class="sup">supuesto</span></p></div>
+  <div class="c"><p class="mono">Después</p><b>Margen como proveedor</b><p>Compramos y revendemos: <strong>8–15% bruto</strong>. <span class="sup">supuesto</span></p></div>
+ </div>
+ <div class="ex"><span class="mono">Ejemplo</span><span class="amt">Pedido de USD 22.000 (CIF) × 4% = <b>~USD 900</b> de fee</span><span class="sup">supuesto</span></div>
+ <p class="src">Fuente: startup-trading-agentica.md §7 (fuentes de ingresos), §8.2 (P&amp;L de un pedido) · Todos los porcentajes son supuestos</p>
+ <aside class="notes"><p>¿Cómo ganamos plata? Al principio, cobrando un fee por cada compra que gestionamos, sin comprar stock. El supuesto es entre 3 y 6 por ciento del valor del pedido. Por ejemplo, en un pedido de 22 mil dólares, un 4 por ciento son unos 900 dólares.</p><p>Más adelante, cuando haya clientes que repiten y capital, compramos y revendemos con margen, que estimamos entre 8 y 15 por ciento. Todo esto hay que validarlo.</p></aside>
+</section>
+
+<!-- 08 -->
+<section class="slide s08" data-title="Por qué ahora">
+ <p class="kicker"><b>07</b> · Por qué ahora</p>
+ <div class="head"><div class="rule"></div><h2>Por qué <span class="g">ahora</span></h2></div>
+ <div class="four">
+  <div class="k"><p class="mono">El corredor</p><b>Jama y Sico, operativos</b><p>Sico reabrió a cargas en julio. El puente Porto Murtinho va al 93%.</p></div>
+  <div class="k"><p class="mono">11/12/2026</p><b>Simulador Infra S.A.</b><p>Lanzamiento oficial. Ya está en línea y muestra el estado de los pasos.</p></div>
+  <div class="k"><p class="mono">01/12/2026</p><b>Papeles electrónicos</b><p>Brasil exige MIC/DTA y CRT electrónicos para importar por ruta.</p></div>
+  <div class="k ai"><p class="mono">Agentes de IA</p><b>Cotizar se volvió barato</b><p>Es trabajo repetitivo y de papeles: justo lo que un agente hace bien.</p></div>
+ </div>
+ <p class="src">Fuentes: <a href="https://www.eltribuno.com/salta/2026-7-11-16-59-0-reabrieron-el-paso-de-sico-para-cargas-y-particulares-un-punto-clave-para-la-mineria-y-el-comercio">El Tribuno (Sico)</a> · <a href="https://www.campograndenews.com.br/economia/com-93-de-execucao-ponte-bioceanica-deve-ficar-pronta-ate-marco">Campo Grande News, 29/11/2026</a> · <a href="https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/brasil-e-chile-avancam-em-entendimentos-sobre-transporte-rodoviario-internacional-e-corredor-bioceanico">ANTT</a> · <a href="https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio-exterior/manuais/despacho-de-importacao/sistemas/cct-importacao-modal-rodoviario/perguntas-e-respostas-cct-rodoviario">Receita Federal</a> · informe-inicial.md §2–§5</p>
+ <aside class="notes"><p>¿Por qué ahora? Cuatro cosas juntas. El corredor: Jama y Sico están operativos, Sico reabrió a cargas en julio y el puente de Porto Murtinho va al 93 por ciento. El 11 de diciembre se lanza el simulador de Infra S.A., que ya muestra el estado de los pasos. Desde el 1 de diciembre Brasil pide los papeles de transporte en formato electrónico.</p><p>Y los agentes de IA hacen barato justo este trabajo: repetitivo y de papeles.</p></aside>
+</section>
+
+<!-- 09 -->
+<section class="slide s09" data-title="El tamaño">
+ <p class="kicker"><b>08</b> · El tamaño</p>
+ <p class="mono lbl">Solo una minera · Argentina · 2025/26</p>
+ <div class="big"><span style="font-size:.42em;letter-spacing:-2px">USD</span> <span class="g">696,2 M</span></div>
+ <p class="cap">en compras de <b>Rio Tinto</b> en Argentina.</p>
+ <div class="row">
+  <div><b>50%</b><p class="l">fue a empresas del NOA</p></div>
+  <p class="gap">Y hay más compradores: Exar, Eramet, Ganfeng, Zijin, Posco, Galan.<br><strong>Lo que no sabemos:</strong> cuánto de eso es repuestos y EPP. Es lo primero que vamos a preguntar.</p>
+ </div>
+ <p class="src">Fuentes: <a href="https://www.eltribuno.com/mineria/2026-10-11-1-10-0-rio-tinto-lanzo-portal-de-registro-de-proveedores">El Tribuno, 11/10/2026</a> · datos/operadores_litio_noa.csv · startup-trading-agentica.md §2</p>
+ <aside class="notes"><p>¿De qué tamaño es esto? Una sola minera, Rio Tinto, compró 696 millones de dólares en Argentina en 2025 y 2026, y la mitad fue a empresas del NOA. Dato de El Tribuno.</p><p>Y hay más compradores: Exar, Eramet, Ganfeng, Zijin, Posco, Galan. Lo que no sabemos es cuánto de eso son repuestos y EPP; no es público, y es lo primero que vamos a preguntar en las entrevistas.</p></aside>
+</section>
+
+<!-- 10 -->
+<section class="slide s10" data-title="Riesgos">
+ <p class="kicker"><b>09</b> · Riesgos</p>
+ <div class="head"><div class="rule"></div><h2>Lo que <span class="g">puede salir mal</span></h2></div>
+ <div class="rows">
+  <div class="r"><b>Hay que poner plata antes de cobrar</b><p>En la aduana se paga ~75% del valor en impuestos y percepciones, y la minera paga a 60–90 días. <span class="sup">supuesto</span></p><p class="fix">→ Arrancar con fee, sin comprar stock.</p></div>
+  <div class="r"><b>Necesitamos un socio local</b><p>En Jujuy, si más de la mitad del capital es de afuera, la empresa no cuenta como local.</p><p class="fix">→ Asociarnos con una pyme jujeña inscripta.</p></div>
+  <div class="r"><b>Las reglas cambian</b><p>Decreto 1366/2026, Res. 73/2026 todavía sin operar, acuerdo con EE.UU. sin ratificar.</p><p class="fix">→ Seguir la normativa con agentes; no depender de una sola regla.</p></div>
+ </div>
+ <p class="src">Fuentes: <a href="https://theargentinethread.com/es/guia/impuestos/aduana/">The Argentine Thread (tributos de importación)</a> · <a href="https://proveedores.registrominero.jujuy.gob.ar/Reglamento%20Registro%20de%20Proveedores%20Mineros.pdf">Reglamento Registro Jujuy</a> · startup-trading-agentica.md §8.1, §12</p>
+ <aside class="notes"><p>Los riesgos, en criollo. Uno: hay que poner plata antes de cobrar. En la aduana se paga cerca del 75 por ciento del valor entre impuestos y percepciones, y la minera paga a 60 o 90 días; son números de ejemplo. Por eso arrancamos con fee y sin stock.</p><p>Dos: necesitamos un socio local, porque si el capital es mayoritariamente de afuera no contamos como locales. Tres: las reglas cambian seguido.</p></aside>
+</section>
+
+<!-- 11 -->
+<section class="slide s11 dark closing" data-title="Próximos pasos">
+ <img class="logo" src="assets/jujuydev-lockup-white.png" alt="jujuy.dev">
+ <p class="kicker"><b>10</b> · Próximos pasos</p>
+ <div class="head"><div class="rule"></div><h2>Lo próximo, en <span class="g">2 a 4 semanas</span>.</h2></div>
+ <div class="three">
+  <div class="t"><div class="big g">1</div><b>Pyme socia inscripta</b><p>Jujeña, en el registro de proveedores mineros. La inscripción lleva tiempo: arrancar ya.</p></div>
+  <div class="t"><div class="big g">15</div><b>Entrevistas</b><p>Compradores, contratistas, pymes inscriptas, un despachante y un transportista.</p></div>
+  <div class="t"><div class="big g">3</div><b>Pedidos piloto</b><p>Reales, de una categoría, cotizados con agentes. Sin importar nada todavía.</p></div>
+ </div>
+ <p class="ask">¿Te sumás? <span>Presentanos compradores o una pyme inscripta, y acompañá la validación.</span></p>
+ <p class="src">Fuente: startup-trading-agentica.md §0 (puntos 9–10), §11 · Franco Agustín Durán · jujuy.dev</p>
+ <aside class="notes"><p>Lo próximo, en dos a cuatro semanas, son tres cosas. Una pyme jujeña socia, ya inscripta como proveedora minera. Quince entrevistas con compradores, contratistas, pymes, un despachante y un transportista. Y tres pedidos reales cotizados con agentes, sin importar nada todavía.</p><p>¿Cómo te podés sumar? Presentándonos compradores o una pyme inscripta, y acompañando la validación. Gracias.</p></aside>
+</section>
+
+<!-- anexo -->
+<section class="slide sdiv" data-title="Anexo">
+ <p class="kicker">Material de respaldo</p>
+ <div class="copy"><div class="rule"></div><h2>Anexo</h2><p>Foco, modelo de negocio y competencia, por si preguntan.</p></div>
+ <aside class="notes"><p>Acá termina la historia. Lo que sigue es material de respaldo, para mostrar solo si preguntan: dónde no vamos a jugar, el modelo de negocio completo y la competencia.</p></aside>
+</section>
+
+<!-- a1 -->
+<section class="slide a1" data-title="Dónde no jugar">
  <div class="no">
   <p class="mono">Dónde no jugar · commodities</p>
   <div class="big g">~96%</div>
@@ -257,7 +340,7 @@
   <div class="kt"><span class="chip">Soda ash</span><span class="chip">Cal</span><span class="chip">Ácidos</span></div>
   <p style="font-size:19px;color:#b9bdc6;margin-top:22px">Ahí el corredor no es ventaja: es la ruta incumbente. Y el Atlántico (Timbúes, 4.º trim. 2027) viene a competir.</p>
  </div>
- <p class="kicker"><b>07</b> · Foco</p>
+ <p class="kicker"><b>A1</b> · Anexo · Foco</p>
  <div class="si">
   <div class="rule"></div><h2>Dónde <span class="g">sí</span>: la cola larga</h2>
   <ul>
@@ -271,9 +354,9 @@
  <aside class="notes"><p>Tan importante como saber dónde jugar es saber dónde no.</p><p>Los reactivos, soda ash, cal y ácidos, son el insumo más pesado, pero los compra la mesa global del operador y alrededor del 96% de la soda ash ya entra por Antofagasta. El dato es de Xtellus, una consultora con tesis a favor de Timbúes, así que hay que leerlo con ese sesgo. Ahí el corredor ya es la ruta incumbente, y el Atlántico viene a competir.</p><p>El foco es la cola larga: repuestos de flota pesada, EPP y MRO en kits, y última milla con un socio logístico, sin tomar propiedad de reactivos. Es un wedge a validar.</p></aside>
 </section>
 
-<!-- 08 -->
-<section class="slide s08" data-title="Modelo de negocio">
- <p class="kicker"><b>08</b> · Modelo de negocio</p>
+<!-- a2 -->
+<section class="slide a2" data-title="Modelo de negocio">
+ <p class="kicker"><b>A2</b> · Anexo · Modelo de negocio</p>
  <div class="head"><div class="rule"></div><h2>Primero <span class="g">fee sin stock</span>. Margen después.</h2></div>
  <div class="grid">
   <div class="card"><p class="mono">Clientes</p><p>Compras de operaciones de litio del NOA, contratistas mineros y pymes locales que quieren vender.</p></div>
@@ -292,9 +375,9 @@
  <aside class="notes"><p>El Canvas resumido. Clientes: las áreas de compras de las operaciones de litio, los contratistas y, del lado de la oferta, pymes locales.</p><p>La propuesta: cotización puesta en mina con proveedor local inscripto, origen conveniente y la carpeta aduanera lista.</p><p>Ingresos, en orden: arrancamos con un fee de gestión sin tomar stock, el supuesto es 3 a 6% del CIF más gastos. Cuando haya clientes recurrentes y capital, pasamos a margen de reventa, supuesto 8 a 15% bruto en MRO. Más adelante, suscripción al directorio consultable por agentes, supuesto 150 a 800 dólares por mes por proveedor.</p><p>Todos esos números son supuestos; ninguno está validado. Y el costo más pesado no es el software: es el capital de trabajo.</p></aside>
 </section>
 
-<!-- 09 -->
-<section class="slide s09" data-title="Competencia y diferencial">
- <p class="kicker"><b>09</b> · Competencia</p>
+<!-- a3 -->
+<section class="slide a3" data-title="Competencia y diferencial">
+ <p class="kicker"><b>A3</b> · Anexo · Competencia</p>
  <div class="head"><div class="rule"></div><h2>El RFQ con IA ya existe. <span class="g">Importar y entregar como local</span>, no.</h2></div>
  <table>
   <thead><tr><th></th><th>RFQ digital / IA</th><th>Importa y nacionaliza</th><th>Proveedor local inscripto</th><th>Entrega en mina</th></tr></thead>
@@ -308,54 +391,6 @@
  <p class="moat">Diferencial: elegibilidad local + datos propios del corredor + retorno cargado. <span>La IA sola no es el moat.</span></p>
  <p class="src">Fuentes: <a href="https://matchindustrias.com.ar/">matchindustrias.com.ar</a> · <a href="https://www.unilinkcorp.com/">unilinkcorp.com</a> (cifras autodeclaradas) · datos/competidores_abastecimiento.csv · startup-trading-agentica.md §10</p>
  <aside class="notes"><p>El espacio de marketplace y RFQ con IA ya tiene jugadores: Match Industrias, de Neuquén, y Unilink, con oficinas en Santiago, Miami y Buenos Aires. Ninguno importa, nacionaliza ni entrega como proveedor local, según lo que vi.</p><p>Los distribuidores locales sí son locales, pero, según Despegue, casi no tienen comercio exterior ni tecnología.</p><p>Nuestro lugar es la combinación: proveedor local inscripto que importa por el corredor y entrega, orquestado por agentes. No vi a nadie ahí, pero puede haber informales; se confirma en entrevistas.</p><p>El moat posible: elegibilidad legal local, datos propios de precios y plazos del corredor, desempeño en homologación y retorno cargado. La IA en sí no es el moat.</p></aside>
-</section>
-
-<!-- 10 -->
-<section class="slide s10" data-title="Riesgos">
- <p class="kicker"><b>10</b> · Riesgos</p>
- <div class="left">
-  <p class="mono">Riesgo n.º 1 · capital de trabajo</p>
-  <div class="big g">~75%</div>
-  <p>del CIF se paga en aduana en tributos y percepciones; buena parte se recupera después.</p>
-  <small>Ejemplo: CIF 100, DIE 16%, importador revendedor → ≈74,9 en aduana, ≈55,9 recuperables. <span class="sup">supuesto</span></small>
- </div>
- <div class="rows">
-  <div class="r"><b>Capital local obligatorio</b><p>En Jujuy, capital extranjero mayor al 50% descalifica. <em>→</em> Vehículo local + UTE con pyme inscripta.</p></div>
-  <div class="r"><b>Homologación lenta</b><p>Registrarse no garantiza invitación a cotizar. <em>→</em> Entrar de la mano de pymes ya homologadas.</p></div>
-  <div class="r"><b>Regulación en movimiento</b><p>Decreto 1366/2026, Res. 73/2026 aún sin operar, ARTI sin ratificar. <em>→</em> Monitoreo con agentes; no depender de un régimen.</p></div>
-  <div class="r"><b>Cobro y ciclo del litio</b><p>Cobro a 60–90 días <span class="sup">supuesto</span>. <em>→</em> Fee sin stock, anticipos, factoring.</p></div>
- </div>
- <p class="src">Fuentes: <a href="https://theargentinethread.com/es/guia/impuestos/aduana/">The Argentine Thread (tributos de importación)</a> · <a href="https://proveedores.registrominero.jujuy.gob.ar/Reglamento%20Registro%20de%20Proveedores%20Mineros.pdf">Reglamento Registro Jujuy</a> · startup-trading-agentica.md §8.1, §12</p>
- <aside class="notes"><p>El riesgo número uno no es la tecnología: es el capital de trabajo.</p><p>En un ejemplo ilustrativo, con CIF 100 y derecho de importación de 16% como en neumáticos, un importador revendedor paga cerca de 75 en aduana. Unos 56 son IVA y percepciones que se recuperan con el tiempo, pero mientras tanto la plata está inmovilizada. Es un supuesto de cálculo, no una cotización.</p><p>Segundo, capital local: en Jujuy, si el capital extranjero pasa el 50%, la empresa no califica como local. Esto condiciona a cualquier inversor; se resuelve con un vehículo local y una UTE.</p><p>Tercero, homologación: registrarse en el portal de Rio Tinto no garantiza que te inviten a cotizar.</p><p>Cuarto, la regulación cambia: Decreto 1366, Resolución 73 que todavía no opera, ARTI sin ratificar.</p><p>Por eso empezamos con fee sin stock.</p></aside>
-</section>
-
-<!-- 11 -->
-<section class="slide s11" data-title="Plan 0–24 meses">
- <p class="kicker"><b>11</b> · Plan 0–24 meses</p>
- <div class="head"><div class="rule"></div><h2>Del primer pedido a <span class="g">plataforma</span>.</h2></div>
- <div class="phases">
-  <div class="phase"><p class="mono">Semanas 0–3</p><b>Validación</b><ul><li>15 conversaciones con compradores, contratistas y pymes</li><li>Sin importar nada</li></ul><p class="goal">3 pedidos reales cotizados</p></div>
-  <div class="phase"><p class="mono">Semanas 3–8</p><b>Primeros pedidos</b><ul><li>3–5 pedidos de 1 categoría</li><li>Fee sin stock, despachante aliado</li></ul><p class="goal">Margen y ciclo de pedido medidos</p></div>
-  <div class="phase"><p class="mono">Meses 3–9</p><b>Homologación</b><ul><li>Portal Rio Tinto y precalificación Exar</li><li>Contratos marco de una categoría</li></ul><p class="goal">10 clientes recurrentes, ≥USD 150k/mes GMV <span class="sup">supuesto</span></p></div>
-  <div class="phase"><p class="mono">Meses 9–24</p><b>Directorio para agentes</b><ul><li>Proveedores verificados consultables por MCP/API</li><li>Retorno cargado, categorías 2 y 3</li></ul><p class="goal">Datos propios del corredor</p></div>
- </div>
- <p class="src">Fuente: startup-trading-agentica.md §11 (del primer pedido a startup escalable)</p>
- <aside class="notes"><p>El plan en cuatro fases.</p><p>Semanas 0 a 3: validación casi sin costo. 15 conversaciones y 3 pedidos reales cotizados por nosotros. Éxito es que al menos un comprador quiera probar con un pedido chico.</p><p>Semanas 3 a 8: concierge con agentes. 3 a 5 pedidos de una sola categoría, con fee y sin stock, y un despachante aliado.</p><p>Meses 3 a 9: homologación en el portal de Rio Tinto y la precalificación de Exar. El hito, que es un supuesto, es 10 clientes recurrentes, 150 mil dólares por mes de volumen y margen bruto de 10% o más.</p><p>Meses 9 a 24: el directorio verificado de proveedores, consultable por agentes vía MCP o API, retorno cargado y nuevas categorías.</p></aside>
-</section>
-
-<!-- 12 -->
-<section class="slide s12 dark" data-title="Próximos pasos">
- <img class="logo" src="assets/jujuydev-lockup-white.png" alt="jujuy.dev">
- <p class="kicker"><b>12</b> · Próximos pasos</p>
- <div class="head"><div class="rule"></div><h2>Lo próximo, en <span class="g">2 a 4 semanas</span>.</h2></div>
- <div class="three">
-  <div class="t"><div class="big g">1</div><b>Pyme socia inscripta</b><p>Jujeña, en el registro de proveedores mineros. La inscripción lleva tiempo: arrancar ya.</p></div>
-  <div class="t"><div class="big g">15</div><b>Entrevistas</b><p>Compradores, contratistas, pymes inscriptas, un despachante y un transportista.</p></div>
-  <div class="t"><div class="big g">3</div><b>Pedidos piloto</b><p>Reales, de una categoría, cotizados con agentes. Sin importar nada todavía.</p></div>
- </div>
- <p class="ask">¿Te sumás? <span>Presentanos compradores o una pyme inscripta, y acompañá la validación.</span></p>
- <p class="src">Fuente: startup-trading-agentica.md §0 (puntos 9–10), §11 · Franco Agustín Durán · jujuy.dev</p>
- <aside class="notes"><p>Cierro con lo concreto. No pedimos capital para importar: primero hay que validar.</p><p>Uno: una pyme jujeña socia ya inscripta en el registro. Es lo que más tarda, por eso conviene empezar ya.</p><p>Dos: 15 entrevistas con compradores, contratistas, pymes, un despachante y un transportista.</p><p>Tres: tomar 3 pedidos reales de una categoría y cotizarlos con agentes, sin importar nada todavía.</p><p>La regla: no abrir sociedad ni importar hasta tener 2 o 3 pedidos comprometidos por escrito.</p><p>¿Cómo te podés sumar? Presentándonos compradores o una pyme inscripta, y acompañando la validación. Gracias.</p></aside>
 </section>
 
 <div class="progress"><i></i></div><div class="counter"></div>

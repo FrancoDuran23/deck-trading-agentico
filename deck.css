@@ -53,7 +53,7 @@ body.presenter .notes-panel{border-left-color:var(--accent)}
 html.shot .deck-ui{display:none}
 /* logo monocromo (versión blanca de la marca, oscurecida en fondo claro) */
 .logo.mono-logo{filter:brightness(0);opacity:.88}
-.s01 .kicker,.s12 .kicker{left:auto;right:56px}
-.s12 .rule{background:#9db8ff}
-.s02 .num .g,.s07 .no .g{color:#9db8ff}
-.logo.mono-logo,.s12 .logo{height:36px;top:32px}
+.s01 .kicker,.closing .kicker{left:auto;right:56px}
+.closing .rule{background:#9db8ff}
+.a1 .no .g{color:#9db8ff}
+.logo.mono-logo,.closing .logo{height:36px;top:32px}
